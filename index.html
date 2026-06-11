@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Para o amor da minha vida</title>
+    <meta
+      name="description"
+      content="Uma surpresa romântica, responsiva e cheia de carinho para o Dia dos Namorados."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="soft-overlay" aria-hidden="true"></div>
+    <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="mainTitle">
+        <div class="hero-copy" data-animate>
+          <p class="date-kicker">
+            <span>12 de junho</span>
+            <span id="dateStatus">Dia dos Namorados</span>
+          </p>
+          <h1 id="mainTitle">
+            <span>Para Helena,</span>
+            <span>meu amor</span>
+          </h1>
+          <p class="lead">
+            Eu fiz esse cantinho para guardar um pouco da nossa história: da
+            igreja, da primeira mensagem e de tudo que a gente virou tão rápido.
+          </p>
+        </div>
+
+        <figure class="photo-panel" data-animate>
+          <div class="photo-frame photo-carousel" id="photoCarousel" aria-label="Carrossel de fotos do casal">
+            <div class="photo-slide is-active" style="--photo: url('assets/couple-1.jpeg')">
+              <img src="assets/couple-1.jpeg" alt="Nós dois em um momento de carinho" />
+            </div>
+            <div class="photo-slide" style="--photo: url('assets/couple-2.jpeg')">
+              <img src="assets/couple-2.jpeg" alt="Beijo na testa e sorriso junto" />
+            </div>
+            <div class="photo-slide" style="--photo: url('assets/couple-3.jpeg')">
+              <img src="assets/couple-3.jpeg" alt="Nós dois sorrindo juntos" />
+            </div>
+            <div class="photo-slide" style="--photo: url('assets/couple-4.jpeg')">
+              <img src="assets/couple-4.jpeg" alt="Selfie juntinhos" />
+            </div>
+            <div class="photo-slide" style="--photo: url('assets/couple-5.jpeg')">
+              <img src="assets/couple-5.jpeg" alt="Beijinho de lado" />
+            </div>
+            <div class="photo-slide" style="--photo: url('assets/couple-6.jpeg')">
+              <img src="assets/couple-6.jpeg" alt="Nós dois sorrindo no sofá" />
+            </div>
+            <button class="photo-nav photo-nav-prev" id="prevPhoto" type="button" aria-label="Foto anterior">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <button class="photo-nav photo-nav-next" id="nextPhoto" type="button" aria-label="Próxima foto">
+              <span aria-hidden="true">›</span>
+            </button>
+          </div>
+          <figcaption id="photoCaption">Meu lugar favorito é do seu lado.</figcaption>
+          <div class="photo-dots" id="photoDots" aria-label="Escolher foto"></div>
+        </figure>
+
+        <section class="message-board" aria-label="Mensagens de carinho" data-animate>
+          <p class="message-label">Hoje e sempre</p>
+          <p class="message-text" id="messageText">
+            Desde a primeira vez que te vi na igreja, já fiquei completamente apaixonado.
+          </p>
+          <div class="message-dots" id="messageDots" aria-label="Escolher mensagem"></div>
+        </section>
+      </section>
+
+      <section class="notes" aria-label="Pequenas declarações">
+        <article class="note" data-reveal>
+          <span class="note-number">01</span>
+          <h2>Primeiro Olhar</h2>
+          <p>
+            Desde a primeira vez que te vi, ja me apaixonei
+          </p>
+        </article>
+
+        <article class="note" data-reveal>
+          <span class="note-number">02</span>
+          <h2>Teu Abraço</h2>
+          <p>
+            Teu abraço me traz paz
+          </p>
+        </article>
+
+        <article class="note" data-reveal>
+          <span class="note-number">03</span>
+          <h2>Sua Ligação</h2>
+          <p>
+            A sua ligação é o momento que eu mais espero todos os dias
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
