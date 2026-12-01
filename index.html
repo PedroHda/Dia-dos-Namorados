@@ -3,101 +3,148 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Para o amor da minha vida</title>
-    <meta
-      name="description"
-      content="Uma surpresa romântica, responsiva e cheia de carinho para o Dia dos Namorados."
-    />
+    <meta name="theme-color" content="#fbf5f2" />
+    <meta name="description" content="Helena e Pedro. Sete meses de carinho, sorrisos e uma história que eu escolheria viver de novo. Um cantinho nosso, feito com amor." />
+    <title>Helena & Pedro · Um cantinho nosso</title>
+    <link rel="icon" href="assets/heart.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="responsive.css" />
+    <script src="photos.js" defer></script>
+    <script src="script.js" defer></script>
   </head>
   <body>
-    <div class="soft-overlay" aria-hidden="true"></div>
-    <div class="hearts-layer" id="heartsLayer" aria-hidden="true"></div>
+    <a class="skip-link" href="#inicio">Ir para o conteúdo</a>
 
-    <main class="page-shell">
-      <section class="hero" aria-labelledby="mainTitle">
-        <div class="hero-copy" data-animate>
-          <p class="date-kicker">
-            <span>12 de junho</span>
-            <span id="dateStatus">Dia dos Namorados</span>
-          </p>
-          <h1 id="mainTitle">
-            <span>Para Helena,</span>
-            <span>meu amor</span>
-          </h1>
-          <p class="lead">
-            Eu fiz esse cantinho para guardar um pouco da gente: da
-            igreja, da primeira mensagem e de tudo que a gente virou tão rápido.
-          </p>
+    <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.4 4.9a5.4 5.4 0 0 0-7.6 0L12 5.8l-.8-.9A5.4 5.4 0 0 0 3.6 12L12 20l8.4-8a5.4 5.4 0 0 0 0-7.1Z" /></symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24"><path d="M12 2c0 7-3 10-10 10 7 0 10 3 10 10 0-7 3-10 10-10-7 0-10-3-10-10Z" /></symbol>
+        <symbol id="icon-envelope" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6M3 18l6-7m12 7-6-7" /></symbol>
+        <symbol id="art-hearts" viewBox="0 0 240 240">
+          <path d="M112 183C85 166 42 137 42 100c0-34 41-42 59-15 14-35 59-32 64 1 5 30-27 65-53 97Z" /><path d="M143 184c-19-21-43-49-35-74 9-28 40-27 49-5 17-18 47-6 41 18-6 25-32 45-55 61Z" /><path class="art-fine" d="m49 54-4-14m-9 25-13-3m150-9 6-12m5 25 15-1M67 189l-6 11m116-9 7 10M114 42v14m-7-7h14" />
+        </symbol>
+        <symbol id="art-flower" viewBox="0 0 240 240">
+          <path d="M116 207c7-38 12-70 7-102M121 153c-36 1-51-24-51-24 31-3 48 9 51 24Zm2 22c33-1 47-26 47-26-28-2-42 9-47 26Z" /><path d="M122 103c-28 12-38-8-24-24-23-15-10-40 12-31 6-28 34-25 34 0 26-6 34 20 13 32 16 21-10 38-25 20Z" /><circle cx="124" cy="74" r="12" /><path class="art-fine" d="m63 69-7-8m118 51 9 3M75 184l-6 7m99-157 4-9" />
+        </symbol>
+        <symbol id="art-moon" viewBox="0 0 240 240">
+          <path d="M159 153c-49 7-83-38-66-82-37 9-57 53-36 88 22 37 78 40 102-6Z" /><path d="M161 62c0 17-7 24-23 24 16 0 23 7 23 24 0-17 7-24 23-24-16 0-23-7-23-24ZM191 132c0 9-4 13-13 13 9 0 13 4 13 13 0-9 4-13 13-13-9 0-13-4-13-13Z" /><path class="art-fine" d="M114 35v12m-6-6h12M47 84v10m-5-5h10m87 105v10m-5-5h10" />
+        </symbol>
+        <symbol id="art-hug" viewBox="0 0 240 240">
+          <path d="M79 117c-18 5-26 25-21 41 6 20 33 32 62 32s56-12 62-32c5-16-3-36-21-41M79 117c3 31 20 43 41 43s38-12 41-43M73 151c23 0 31 24 47 24s24-24 47-24" /><path d="M121 123c-16-10-40-26-40-47 0-20 23-26 40-10 17-16 40-10 40 10 0 21-24 37-40 47Z" /><path class="art-fine" d="m56 82-12-5m138 5 12-5M121 35V23m-7 6h14" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <header class="site-header wrap">
+      <a class="brand" href="#inicio" aria-label="Nós dois, início"><svg class="icon brand-heart" aria-hidden="true"><use href="#icon-heart" /></svg><span>nós, dois.</span></a>
+      <nav aria-label="Navegação principal"><a href="#historia">Nossa história</a><a href="#momentos">Nossos momentos</a><a href="#carta">Uma cartinha</a></nav>
+      <span class="header-date">juntinhos desde maio <svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg></span>
+    </header>
+
+    <main id="inicio">
+      <section class="hero wrap" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="tiny-line"></span> PARA HELENA, COM TODO O MEU AMOR</p>
+          <h1 id="heroTitle">A vida ficou mais bonita quando virou <em>nós.</em></h1>
+          <p class="hero-description">Sete meses desde que a gente começou a escrever a nossa história. E, de todas as coisas bonitas que me aconteceram, você continua sendo a minha favorita.</p>
+          <a class="button button-primary" href="#carta"><svg class="icon" aria-hidden="true"><use href="#icon-envelope" /></svg> Tem uma cartinha pra você</a>
+          <p class="handwritten hero-signature">com amor, do seu shao shao <span aria-hidden="true">♡</span></p>
         </div>
+        <div class="hero-collage" aria-label="Fotos de Helena e Pedro">
+          <span class="collage-annotation handwritten">meu lugar favorito…</span>
+          <svg class="collage-star star-one" aria-hidden="true"><use href="#icon-star" /></svg><svg class="collage-star star-two" aria-hidden="true"><use href="#icon-star" /></svg>
+          <figure class="polaroid polaroid-back"><div class="photo-space photo-space-flower"><img src="assets/gallery/thumb-18.webp" alt="Helena e Pedro sorrindo sentados em uma árvore" width="450" height="600" decoding="async" /></div><figcaption class="handwritten">você faz tudo florescer.</figcaption></figure>
+          <figure class="polaroid polaroid-front"><span class="photo-tape" aria-hidden="true"></span><div class="photo-space photo-space-hearts"><img src="assets/gallery/moment-46.webp" alt="Helena e Pedro sorrindo com árvores ao fundo" width="1050" height="1400" fetchpriority="high" decoding="async" /></div><figcaption class="handwritten">…continua sendo com você. ♡</figcaption></figure>
+          <div class="anniversary-seal" aria-label="Sete meses de nós"><span>JÁ SÃO</span><strong>7</strong><span>MESES DE NÓS</span></div>
+          <p class="collage-footnote">a nossa história, em pequenos instantes</p>
+        </div>
+      </section>
 
-        <figure class="photo-panel" data-animate>
-          <div class="photo-frame photo-carousel" id="photoCarousel" aria-label="Carrossel de fotos do casal">
-            <div class="photo-slide is-active" style="--photo: url('assets/couple-1.jpeg')">
-              <img src="assets/couple-1.jpeg" alt="Nós dois em um momento de carinho" />
-            </div>
-            <div class="photo-slide" style="--photo: url('assets/couple-2.jpeg')">
-              <img src="assets/couple-2.jpeg" alt="Beijo na testa e sorriso junto" />
-            </div>
-            <div class="photo-slide" style="--photo: url('assets/couple-3.jpeg')">
-              <img src="assets/couple-3.jpeg" alt="Nós dois sorrindo juntos" />
-            </div>
-            <div class="photo-slide" style="--photo: url('assets/couple-4.jpeg')">
-              <img src="assets/couple-4.jpeg" alt="Selfie juntinhos" />
-            </div>
-            <div class="photo-slide" style="--photo: url('assets/couple-5.jpeg')">
-              <img src="assets/couple-5.jpeg" alt="Beijinho de lado" />
-            </div>
-            <div class="photo-slide" style="--photo: url('assets/couple-6.jpeg')">
-              <img src="assets/couple-6.jpeg" alt="Nós dois sorrindo no sofá" />
-            </div>
-            <button class="photo-nav photo-nav-prev" id="prevPhoto" type="button" aria-label="Foto anterior">
-              <span aria-hidden="true">‹</span>
-            </button>
-            <button class="photo-nav photo-nav-next" id="nextPhoto" type="button" aria-label="Próxima foto">
-              <span aria-hidden="true">›</span>
-            </button>
+      <div class="love-details wrap" aria-label="Um pouquinho da gente">
+        <div><span class="detail-caption">ONDE TUDO COMEÇOU</span><strong>Um olhar na igreja</strong></div><svg class="icon" aria-hidden="true"><use href="#icon-star" /></svg>
+        <div><span class="detail-caption">DESDE MAIO</span><strong>Sete meses escolhendo você</strong></div><svg class="icon" aria-hidden="true"><use href="#icon-star" /></svg>
+        <div><span class="detail-caption">MEU PLANO FAVORITO</span><strong>O que ainda vem com a gente</strong></div>
+      </div>
+
+      <section class="story-section section-space wrap" id="historia" aria-labelledby="storyTitle">
+        <div class="section-heading"><p class="eyebrow">COMO QUEM GUARDA UMA LEMBRANÇA BOA</p><h2 id="storyTitle">O começo de tudo. <em>O meu começo com você.</em></h2><p>Tem encontros que mudam o jeito da gente olhar para a vida.<br class="desktop-break" /> O nosso foi assim.</p></div>
+        <div class="story-timeline">
+          <article class="story-chapter"><div class="chapter-art"><svg aria-hidden="true"><use href="#art-hearts" /></svg></div><div class="chapter-copy"><p class="eyebrow">O PRIMEIRO OLHAR</p><h3>Eu te vi. E algo ficou.</h3><p>Foi na igreja que eu te vi pela primeira vez. Eu ainda não sabia tudo o que a gente ia viver, mas já tinha alguma coisa em você que não saía de mim.</p><span class="handwritten">tem coisa que o coração sabe primeiro.</span></div></article>
+          <article class="story-chapter"><div class="chapter-art"><svg aria-hidden="true"><use href="#art-moon" /></svg></div><div class="chapter-copy"><p class="eyebrow">DAS MENSAGENS AO FRIO NA BARRIGA</p><h3>Aos poucos, você virou meu dia.</h3><p>Uma mensagem, uma conversa, mais uma vontade de ficar perto. O que começou tão simples foi ganhando espaço, até virar essa vontade bonita de dividir a vida com você.</p><span class="handwritten">e eu sempre querendo mais cinco minutinhos.</span></div></article>
+          <article class="story-chapter"><div class="chapter-art"><svg aria-hidden="true"><use href="#art-hug" /></svg></div><div class="chapter-copy"><p class="eyebrow">O NOSSO AGORA</p><h3>Sete meses. E eu ainda sorrio à toa.</h3><p>Teu abraço continua sendo paz. Tua ligação continua sendo uma das partes que eu mais espero do dia. E estar com você continua sendo a minha escolha favorita.</p><span class="handwritten">que sorte a minha poder chamar você de amor.</span></div></article>
+        </div>
+      </section>
+
+      <section class="memories-section section-space" id="momentos" aria-labelledby="memoriesTitle">
+        <div class="wrap">
+          <div class="memories-heading"><div><p class="eyebrow">UM ÁLBUM DO QUE É NOSSO</p><h2 id="memoriesTitle">Se eu pudesse guardar <em>cada instante…</em></h2></div><p>Eu guardaria os teus sorrisos,<br />os nossos abraços e esse jeitinho<br />que só a gente tem.</p></div>
+          <div class="memories-grid" id="memoriesGrid">
+            <figure class="memory"><a class="memory-open" href="assets/gallery/moment-10.webp" data-open-photo="0" aria-label="Ver foto: Helena dando um beijo no rosto de Pedro" aria-haspopup="dialog"><span class="photo-space memory-image memory-rose"><img src="assets/gallery/thumb-10.webp" alt="Helena dando um beijo no rosto de Pedro" width="450" height="600" loading="lazy" decoding="async" /><span class="photo-zoom">ver de pertinho</span></span></a><figcaption><h3>Amor que dá pra ver.</h3><p>O teu carinho sempre encontra o meu sorriso.</p></figcaption></figure>
+            <figure class="memory"><span class="memory-tape" aria-hidden="true"></span><a class="memory-open" href="assets/gallery/moment-18.webp" data-open-photo="1" aria-label="Ver foto: Helena e Pedro sentados em uma árvore" aria-haspopup="dialog"><span class="photo-space memory-image memory-sage"><img src="assets/gallery/thumb-18.webp" alt="Helena e Pedro sorrindo sentados em uma árvore" width="450" height="600" loading="lazy" decoding="async" /><span class="photo-zoom">ver de pertinho</span></span></a><figcaption><h3>Paz é você por perto.</h3><p>Meu lugar favorito continua sendo com você.</p></figcaption></figure>
+            <figure class="memory"><a class="memory-open" href="assets/gallery/moment-23.webp" data-open-photo="2" aria-label="Ver foto: Helena e Pedro com roupas de festa" aria-haspopup="dialog"><span class="photo-space memory-image memory-peach"><img src="assets/gallery/thumb-23.webp" alt="Helena e Pedro juntinhos com roupas de festa" width="480" height="600" loading="lazy" decoding="async" /><span class="photo-zoom">ver de pertinho</span></span></a><figcaption><h3>O meu par.</h3><p>Eu escolheria a gente de novo.</p></figcaption></figure>
           </div>
-          <figcaption id="photoCaption">Meu lugar favorito é do seu lado.</figcaption>
-          <div class="photo-dots" id="photoDots" aria-label="Escolher foto"></div>
-        </figure>
-
-        <section class="message-board" aria-label="Mensagens de carinho" data-animate>
-          <p class="message-label">Hoje e sempre</p>
-          <p class="message-text" id="messageText">
-            Desde a primeira vez que te vi na igreja, já fiquei completamente apaixonado.
-          </p>
-          <div class="message-dots" id="messageDots" aria-label="Escolher mensagem"></div>
-        </section>
+          <div class="gallery-actions"><p id="galleryStatus" role="status">3 de 58 lembranças nossas</p><button class="button button-album" id="showMorePhotos" type="button" aria-controls="memoriesGrid"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg> Ver mais lembranças</button><p class="gallery-hint">Toque em uma foto para abrir e passear por todo o álbum.</p></div>
+          <p class="album-note handwritten">58 pedacinhos de felicidade. E ainda cabe muito mais. ♡</p>
+          <noscript><p class="noscript-message">As três lembranças acima abrem ao tocar. Para passear pelo álbum completo, ative o JavaScript.</p><style>#showMorePhotos { display: none; }</style></noscript>
+        </div>
       </section>
 
-      <section class="notes" aria-label="Pequenas declarações">
-        <article class="note" data-reveal>
-          <span class="note-number">01</span>
-          <h2>Primeiro Olhar</h2>
-          <p>
-            Desde a primeira vez que te vi, ja me apaixonei
-          </p>
-        </article>
-
-        <article class="note" data-reveal>
-          <span class="note-number">02</span>
-          <h2>Teu Abraço</h2>
-          <p>
-            Teu abraço me traz paz
-          </p>
-        </article>
-
-        <article class="note" data-reveal>
-          <span class="note-number">03</span>
-          <h2>Sua Ligação</h2>
-          <p>
-            A sua ligação é o momento que eu mais espero todos os dias
-          </p>
-        </article>
+      <section class="notes-section section-space wrap" aria-labelledby="notesTitle">
+        <div class="notes-intro"><p class="eyebrow">SETE MESES, INFINITOS CARINHOS</p><h2 id="notesTitle">Um bilhetinho para cada <em>pedacinho  que amo em você.</em></h2><p>Tem tanta coisa em você que me faz bem.<br />Separei sete. Mas a lista não termina aqui.</p><span class="handwritten notes-hint">cada coração guarda um carinho ♡</span></div>
+        <div class="notes-interactive">
+          <div class="note-picker" role="group" aria-label="Escolha um dos sete bilhetes">
+            <button class="note-tab is-active" type="button" data-note="0" aria-pressed="true" aria-controls="loveNote" aria-label="Bilhete 1: teu sorriso"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>1</span></button>
+            <button class="note-tab" type="button" data-note="1" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 2: teu abraço"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>2</span></button>
+            <button class="note-tab" type="button" data-note="2" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 3: tua voz"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>3</span></button>
+            <button class="note-tab" type="button" data-note="3" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 4: teu carinho"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>4</span></button>
+            <button class="note-tab" type="button" data-note="4" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 5: nossas conversas"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>5</span></button>
+            <button class="note-tab" type="button" data-note="5" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 6: nossa paz"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>6</span></button>
+            <button class="note-tab" type="button" data-note="6" aria-pressed="false" aria-controls="loveNote" aria-label="Bilhete 7: você por inteiro"><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg><span>7</span></button>
+          </div>
+          <article class="love-note" id="loveNote" aria-live="polite" aria-atomic="true"><span class="note-pin" aria-hidden="true"></span><p class="eyebrow" id="noteLabel">BILHETE 1 DE 7</p><h3 id="noteTitle">Teu sorriso.</h3><p class="note-message" id="noteMessage">Eu gosto do jeito que o teu sorriso muda o meu dia. Às vezes, eu só preciso lembrar dele para sorrir também.</p><div class="note-bottom"><span class="handwritten" id="noteSignature">meu motivo de sorrir à toa.</span><svg class="icon" aria-hidden="true"><use href="#icon-heart" /></svg></div></article>
+          <p class="note-instruction">Toque nos corações. Cada um guarda um carinho.</p>
+          <noscript><p class="noscript-message">Para abrir todos os bilhetinhos, ative o JavaScript. A cartinha abaixo também está disponível no fim da página.</p></noscript>
+        </div>
       </section>
+
+      <section class="letter-section" id="carta" aria-labelledby="letterSectionTitle">
+        <div class="wrap letter-layout">
+          <div class="letter-intro"><p class="eyebrow">ESSA PARTE É SÓ SUA</p><h2 id="letterSectionTitle">Algumas coisas merecem uma <em>carta.</em></h2><p>Não cabe tudo aqui. Mas eu precisava tentar colocar em palavras um pouquinho do que você é pra mim.</p><p class="handwritten letter-dedication">Pra você ler com o coração quentinho.</p></div>
+          <div class="envelope-area">
+            <div class="envelope" aria-hidden="true"><div class="envelope-paper"><span class="handwritten">Helena, meu amor…</span><i></i><i></i><i></i></div><div class="envelope-back"></div><div class="envelope-fold"></div><span class="wax-seal"><svg class="icon"><use href="#icon-heart" /></svg></span><span class="envelope-to handwritten">para a minha pessoa favorita</span></div>
+            <button class="button button-letter" id="openLetter" type="button" aria-haspopup="dialog"><svg class="icon" aria-hidden="true"><use href="#icon-envelope" /></svg> Abrir com carinho</button>
+            <noscript><p><a class="letter-fallback" href="#cartaCompleta">Ler a cartinha</a></p></noscript>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer wrap"><svg class="icon footer-heart" aria-hidden="true"><use href="#icon-heart" /></svg><p class="footer-message">Eu, você e tudo o que ainda vem.</p><p>Feliz Dia dos Namorados, meu amor.</p><span class="footer-signature">HELENA & PEDRO <span aria-hidden="true">♡</span> DESDE MAIO</span></footer>
     </main>
 
-    <script src="script.js"></script>
+    <dialog class="letter-dialog" id="letterDialog" aria-labelledby="letterTitle">
+      <button class="close-dialog" id="closeLetter" type="button" aria-label="Fechar cartinha" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      <article class="letter-paper" id="cartaCompleta">
+        <p class="eyebrow">DE PEDRO, PARA HELENA</p><svg class="icon letter-heart" aria-hidden="true"><use href="#icon-heart" /></svg>
+        <h2 class="handwritten" id="letterTitle">Helena, meu amor,</h2>
+        <p>Se alguém me perguntasse qual foi a melhor parte desses sete meses, eu não saberia escolher um dia. Porque a melhor parte foi ter você em todos eles.</p>
+        <p>Eu penso naquele primeiro olhar na igreja e fico feliz por a nossa história ter começado. Das primeiras mensagens até hoje, você foi virando carinho, companhia, saudade boa e vontade de estar perto.</p>
+        <p>Gosto de saber que existe o teu abraço quando o mundo fica barulhento. Gosto de esperar a tua ligação. Gosto de sorrir quando vejo o teu nome. Mas, acima de tudo, gosto de quem você é, até nos detalhes que talvez você nem perceba.</p>
+        <p>Desde maio, a vida ganhou um nós. E eu quero cuidar disso: das nossas conversas, da nossa paz, desse amor que a gente constrói um pouquinho a cada dia.</p>
+        <p>Obrigado por dividir esse pedacinho da vida comigo. Que a gente tenha muitos outros meses, muitas outras fotos e um monte de histórias bonitas para contar.</p>
+        <p class="letter-final">Se for com você, eu quero continuar.</p>
+        <p class="handwritten letter-signoff">Eu te amo.<br />Do seu Pedro, seu shao shao. <span aria-hidden="true">♡</span></p>
+        <p class="letter-postscript">P.S.: meu lugar favorito continua sendo do seu lado.</p>
+      </article>
+    </dialog>
+    <dialog class="photo-dialog" id="photoDialog" aria-labelledby="photoDialogTitle">
+      <button class="photo-close" id="closePhoto" type="button" aria-label="Fechar foto" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      <header class="photo-dialog-header"><p class="eyebrow">UM ÁLBUM DO QUE É NOSSO</p><h2 id="photoDialogTitle">Um pedacinho de nós.</h2></header>
+      <div class="photo-viewport" id="photoViewport"><img id="lightboxImage" alt="" decoding="async" /><p id="photoLoading" class="photo-loading" role="status">Carregando esse carinho…</p><p class="photo-error" id="photoError" hidden>Essa foto não carregou. Você pode continuar passeando pelo álbum.</p></div>
+      <div class="photo-dialog-caption" aria-live="polite" aria-atomic="true"><h3 id="lightboxTitle"></h3><p id="lightboxMessage"></p></div>
+      <div class="photo-navigation"><button class="button" id="previousPhoto" type="button" aria-label="Foto anterior">Anterior</button><p id="photoCounter" role="status"></p><button class="button" id="nextPhoto" type="button" aria-label="Próxima foto">Próxima</button></div>
+    </dialog>
+    <noscript><style>.letter-dialog:not([open]) { display: block; position: static; width: min(92%, 680px); margin: 40px auto; max-height: none; } .letter-dialog .close-dialog { display: none; } #openLetter { display: none; }</style></noscript>
+    <div class="celebration" id="celebration" aria-hidden="true"></div>
   </body>
 </html>
